@@ -7,9 +7,13 @@ Created a basic index.html file by using Visual Studio, created a git repository
 
 ## Implementation:
 
-Installed Visual Studio in Machine
+Installed Visual Studio in Machine and created a HTML file
 
 ![visual studio](https://user-images.githubusercontent.com/60243183/84222772-67251d00-aaa6-11ea-9ed0-9962955ae38a.png)
+
+The output of HTML code
+
+![image](https://user-images.githubusercontent.com/60243183/84223947-4f02cd00-aaa9-11ea-9d54-bf748c2b700c.png)
 
 Sign in to the Github.
 
