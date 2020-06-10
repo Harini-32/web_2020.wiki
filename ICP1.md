@@ -31,6 +31,15 @@ Created Source and Documentation directories in local GitHub
 
 ![source_doc](https://user-images.githubusercontent.com/60243183/84222877-ab182200-aaa6-11ea-85fd-ebbe297fd1d9.png)
 
+Added source code to source folder
+
+![image](https://user-images.githubusercontent.com/60243183/84223397-d94a3180-aaa7-11ea-8602-6bb1804f67ad.png)
+
+Added screenshots to the documentation folder
+
+![image](https://user-images.githubusercontent.com/60243183/84223426-e535f380-aaa7-11ea-99d6-a3d6a177ca65.png)
+
+
 Pushed source code and documentation to the repository
 
 ![push](https://user-images.githubusercontent.com/60243183/84223230-70fb5000-aaa7-11ea-9e20-57891b8b8584.png)
