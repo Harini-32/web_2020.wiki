@@ -52,6 +52,12 @@ Pushed source code and documentation to the repository
 
 ![push](https://user-images.githubusercontent.com/60243183/84223230-70fb5000-aaa7-11ea-9e20-57891b8b8584.png)
 
+Forking Git repository
+
+![image](https://user-images.githubusercontent.com/60243183/84224193-dcdeb800-aaa9-11ea-9ef5-803299a897ad.png)
+
+![image](https://user-images.githubusercontent.com/60243183/84224223-ec5e0100-aaa9-11ea-812e-5a47ede15e18.png)
+
 ## Conclusion: 
 
 Learned how to use Github, Github Desktop, Visual Studio code. Performed git commit, git clone, git push operations.  
