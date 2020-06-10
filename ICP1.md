@@ -24,8 +24,13 @@ Installed Github Desktop
 ![Github desktop](https://user-images.githubusercontent.com/60243183/84222852-9e93c980-aaa6-11ea-85cd-c0b4f52fbab0.png)
 
 Clone it to the local machine.
+
 ![clone](https://user-images.githubusercontent.com/60243183/84222837-950a6180-aaa6-11ea-82eb-8c8fd6b2f76f.png)
 
 Created Source and Documentation directories in local GitHub  
 
 ![source_doc](https://user-images.githubusercontent.com/60243183/84222877-ab182200-aaa6-11ea-85fd-ebbe297fd1d9.png)
+
+Pushed source code and documentation to the repository
+
+![push](https://user-images.githubusercontent.com/60243183/84223230-70fb5000-aaa7-11ea-9e20-57891b8b8584.png)
