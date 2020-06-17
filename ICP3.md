@@ -6,10 +6,12 @@ Designed a Rock-paper-scissors game, created a web page with responsiveness.
 
 Designed rock-paper-scissors game by using javascript, added basisUI to the web page with CSS styling
 
+The response is based on user choice and computer choice. 
 
+Here Paper wins
 ![image](https://user-images.githubusercontent.com/60243183/84856374-84249780-b034-11ea-8e78-dc8be048eb67.png)
 
-
+Here
 ![image](https://user-images.githubusercontent.com/60243183/84856386-8f77c300-b034-11ea-9fdf-dba8595292c1.png)
 
 ![image](https://user-images.githubusercontent.com/60243183/84856404-9c94b200-b034-11ea-8ccf-bb671f4870a4.png)
