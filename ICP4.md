@@ -42,7 +42,7 @@ The below function makes an XMLHTTP request and gets the data from an API.
 
 ![image](https://user-images.githubusercontent.com/60243183/85102713-34c89d80-b1d3-11ea-9435-8a58366b2729.png)
 
-The above function fetches the data when a username is found. And if not it pops up an alert message.
+The below function fetches the data when a username is found. And if not it pops up an alert message.
 
 ![image](https://user-images.githubusercontent.com/60243183/85102967-c0422e80-b1d3-11ea-9eed-b53611a4f645.png)
 
