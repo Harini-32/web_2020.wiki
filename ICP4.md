@@ -30,11 +30,9 @@ When the mouse has hovered over an image it changes as follows:
 
 ## Github API
 
-![image](https://user-images.githubusercontent.com/60243183/85102680-267a8180-b1d3-11ea-86b7-0a3f1821ac26.png)
-
 ### HTML Code
 
-![image](https://user-images.githubusercontent.com/60243183/85102713-34c89d80-b1d3-11ea-9435-8a58366b2729.png)
+![image](https://user-images.githubusercontent.com/60243183/85102680-267a8180-b1d3-11ea-86b7-0a3f1821ac26.png)
 
 ### Javascript code
 
@@ -42,17 +40,19 @@ As a part of this task, when the user enters a Github username,  ID, User name, 
 
 The required code is as follows:
 
+![image](https://user-images.githubusercontent.com/60243183/85102713-34c89d80-b1d3-11ea-9435-8a58366b2729.png)
+
 The below function makes an XMLHTTP request and gets the data from an API.
 
 ![image](https://user-images.githubusercontent.com/60243183/85102967-c0422e80-b1d3-11ea-9eed-b53611a4f645.png)
 
 The above function fetches the data when a username is found. And if not it pops up an alert message.
 
-![image](https://user-images.githubusercontent.com/60243183/85103010-d4862b80-b1d3-11ea-8bf2-06f0cddcf192.png)
-
 ### Output
 
 The output results as follows:
+
+![image](https://user-images.githubusercontent.com/60243183/85103010-d4862b80-b1d3-11ea-8bf2-06f0cddcf192.png)
 
 ![image](https://user-images.githubusercontent.com/60243183/85103038-e4057480-b1d3-11ea-8c14-7d4fe8bf53be.png)
 
