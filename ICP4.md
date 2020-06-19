@@ -4,31 +4,55 @@
 
 As a part of this task, when a mouse has hovered on an image, it has to appear on the required box along with the relevant text. 
 
-HTML code
+### HTML code
 
 ![image](https://user-images.githubusercontent.com/60243183/85102498-ca176200-b1d2-11ea-87f4-1176bc86ee2e.png)
 
-Javascript score
+### Javascript score
+
+The update functionality generally provides the update of the image and text when the mouse has hovered.
+
+The undo function restores the original image.
 
 ![image](https://user-images.githubusercontent.com/60243183/85102560-e9ae8a80-b1d2-11ea-9177-33087b283a4e.png)
 
+### Output
+
+The code results in the following output:
+
+The original output when the mouse isn't covered.
+
 ![image](https://user-images.githubusercontent.com/60243183/85102624-0a76e000-b1d3-11ea-8d6e-ded7efd47ec9.png)
 
-## Github API
-
-HTML Code
+When the mouse has hovered over an image it changes as follows:
 
 ![image](https://user-images.githubusercontent.com/60243183/85102642-15317500-b1d3-11ea-90b9-2f68be6ad533.png)
 
-Javascript code
+## Github API
 
 ![image](https://user-images.githubusercontent.com/60243183/85102680-267a8180-b1d3-11ea-86b7-0a3f1821ac26.png)
 
+### HTML Code
+
 ![image](https://user-images.githubusercontent.com/60243183/85102713-34c89d80-b1d3-11ea-9435-8a58366b2729.png)
+
+### Javascript code
+
+As a part of this task, when the user enters a Github username,  ID, User name, list of repositories, profile picture,  using the Github API.
+
+The required code is as follows:
+
+The below function makes an XMLHTTP request and gets the data from an API.
 
 ![image](https://user-images.githubusercontent.com/60243183/85102967-c0422e80-b1d3-11ea-9eed-b53611a4f645.png)
 
+The above function fetches the data when a username is found. And if not it pops up an alert message.
+
 ![image](https://user-images.githubusercontent.com/60243183/85103010-d4862b80-b1d3-11ea-8bf2-06f0cddcf192.png)
+
+### Output
+
+The output results as follows:
 
 ![image](https://user-images.githubusercontent.com/60243183/85103038-e4057480-b1d3-11ea-8c14-7d4fe8bf53be.png)
 
