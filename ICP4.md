@@ -1,4 +1,6 @@
-## Introduction: Learned and implemented Hover image effects and used GitHub API to display Github data on webpage
+## Introduction:
+
+Learned and implemented Hover image effects and used GitHub API to display Github data on webpage
 
 ## Hover
 
@@ -8,7 +10,7 @@ As a part of this task, when a mouse has hovered on an image, it has to appear o
 
 ![image](https://user-images.githubusercontent.com/60243183/85102498-ca176200-b1d2-11ea-87f4-1176bc86ee2e.png)
 
-### Javascript score
+### Javascript code
 
 The update functionality generally provides the update of the image and text when the mouse has hovered.
 
