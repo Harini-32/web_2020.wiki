@@ -32,7 +32,7 @@ When the mouse has hovered over an image it changes as follows:
 
 ## Github API
 
-As a part of this task, when the user enters a Github username,  ID, User name, list of repositories, profile picture,  using the Github API.
+As a part of this task, when the user enters a Github username,   it displays user ID, Name, list of repositories and profile picture on the web page using the Github API.
 
 ### HTML Code
 
