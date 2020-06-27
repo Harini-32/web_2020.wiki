@@ -36,6 +36,14 @@ Output:
 
 ![image](https://user-images.githubusercontent.com/60243183/85930203-7539b280-b888-11ea-9c0a-492beaae6f0e.png)
 
+### Pizza Recipe
+
 ![image](https://user-images.githubusercontent.com/60243183/85930206-7e2a8400-b888-11ea-8022-a94ce937e658.png)
 
+### Distance to a nearby restaurant
+
 ![image](https://user-images.githubusercontent.com/60243183/85930246-d5305900-b888-11ea-9737-e49399acad71.png)
+
+## Conclusion: 
+
+Learned about routers, services, HTTP and RESTful APIs in Angular and implemented knowledge by doing ICP
