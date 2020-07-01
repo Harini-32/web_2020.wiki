@@ -23,10 +23,10 @@ The main objective of this tutorial is to understand the concept of developing a
 ![image](https://user-images.githubusercontent.com/60243183/78046100-baf7e500-7344-11ea-9dbe-995f7c1b937b.png)
 
 •Pasted in the app.js code along with the password to store the data in MongoDB
-![image](https://user-images.githubusercontent.com/60243183/78046125-c3502000-7344-11ea-8138-86574ab6b871.png)
+![image](https://user-images.githubusercontent.com/60243183/86290310-43dc2200-bbbb-11ea-9665-07952427901e.png)
 
-• In the above code we have used collection: ‘user-dates’—which will create the collection in the database. 
-![image](https://user-images.githubusercontent.com/60243183/78046152-cba85b00-7344-11ea-922f-96d433eacc07.png)
+• In the below code we have used collection: ‘user-dates’—which will create the collection in the database. 
+![image](https://user-images.githubusercontent.com/60243183/86290568-a7664f80-bbbb-11ea-9f37-d911f39a272c.png)
 
 • Collection DB user-dates has been created and loaded the book details successfully.
 ![image](https://user-images.githubusercontent.com/60243183/78046182-d531c300-7344-11ea-9fbb-32f4376a0a10.png)
