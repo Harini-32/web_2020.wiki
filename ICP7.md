@@ -77,4 +77,4 @@ Deleted book
 
 ## Conclusion:
 
-implemented update and delete functionality (user able to update the book details and delete the book from the database)
+Implemented update and delete functionality (user able to update the book details and delete the book from the database)
