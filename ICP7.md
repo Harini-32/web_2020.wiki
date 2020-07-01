@@ -22,7 +22,7 @@ The main objective of this tutorial is to understand the concept of developing a
 • Copy the connection string and paste it in the app.js file 
 ![image](https://user-images.githubusercontent.com/60243183/78046100-baf7e500-7344-11ea-9dbe-995f7c1b937b.png)
 
-•In the above code, the Connection string is pasted in the app.js code along with the password to store the data in mongodb
+•Pasted in the app.js code along with the password to store the data in MongoDB
 ![image](https://user-images.githubusercontent.com/60243183/78046125-c3502000-7344-11ea-8138-86574ab6b871.png)
 
 • In the above code we have used collection: ‘user-dates’—which will create the collection in the database. 
