@@ -31,7 +31,7 @@ Once the user is validated the main page contains the text and a logout button. 
 
 ![image](https://user-images.githubusercontent.com/60243183/86971060-844d1a00-c13e-11ea-9cda-d9ac9c5a4bdf.png)
 
-Once the user is validated the main page contains the text and a logout button which is as follows:
+When the user hits the logout button, it has to redirect to the login page which is done by the following code:
 
 ![image](https://user-images.githubusercontent.com/60243183/86971117-99c24400-c13e-11ea-953a-e9bf64790d2b.png)
 
