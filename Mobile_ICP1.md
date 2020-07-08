@@ -43,7 +43,7 @@ Login Page
 
 Validation messages as follows
 
-![image](https://user-images.githubusercontent.com/60243183/86971784-c034af00-c13f-11ea-9fed-2035acf5049b.png)
+![image](https://user-images.githubusercontent.com/60243183/86972258-a9db2300-c140-11ea-90d0-d053ba50eaaa.png)
 
 Main Page
 
