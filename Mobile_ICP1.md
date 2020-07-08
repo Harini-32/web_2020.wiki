@@ -10,12 +10,12 @@ The task is to create a basic login application.
 
 ### Approach:
 
-Creating a new Android application
-Selecting the SDK, type of device to deploy the application Device Type: Phone and Tablet and API: Latest one
-Select blank activity
-Design page using design
-Add on click activity
-To create a basic login application, it should contain two text fields for the username and password. Along with the text fields, it should contain the button activity which should validate the user name and password and then redirect to the main home page.
+* Creating a new Android application
+* Selecting the SDK, type of device to deploy the application Device Type: Phone and Tablet and API: Latest one
+* Select blank activity
+* Design page using design
+* Add on click activity
+* To create a basic login application, it should contain two text fields for the username and password. Along with the text fields, it should contain the button activity which should validate the user name and password and then redirect to the main home page.
 
 To achieve the above requirement, the layout file for the login page is as follows:
 
@@ -51,4 +51,4 @@ Main Page
 
 ## Conclusion:
 
-Learned basics of android programming and implemented knowledge by doing ICP.
+Learned the basics concepts of android programming and implemented knowledge by doing ICP.
