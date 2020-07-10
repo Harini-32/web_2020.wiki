@@ -54,7 +54,7 @@ Response for the positive feedback
 
 ![image](https://user-images.githubusercontent.com/60243183/87106693-01a28880-c22c-11ea-95a1-7b1d1f579d9e.png)
 
-When user clicks on 'submit order', it gives an option to select the application for the notification.
+When the user clicks on 'submit order', it gives an option to select the application for the notification.
 
 ![image](https://user-images.githubusercontent.com/60243183/87106964-986f4500-c22c-11ea-9d30-6a64ab391fe6.png)
 
@@ -66,6 +66,6 @@ Received email successfully.
 
 ![image](https://user-images.githubusercontent.com/60243183/87107250-4549c200-c22d-11ea-8d5c-d39dcab73e5e.png)
 
-Conclusion:
+## Conclusion:
 
-Learned basic concepts of intents, layouts, and views in android management. Implemented knowledge by designing Pizza ordering app.
+Learned basic concepts of intents, layouts, and views in android management. Implemented knowledge by designing the Pizza ordering app.
