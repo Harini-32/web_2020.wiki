@@ -16,11 +16,12 @@ On clicking any item Earthquake, the user must be directed to the webpage of USG
 
 URL for earthquake data from the USGS dataset
 
-![image](https://user-images.githubusercontent.com/60243183/87699671-2e422d00-c763-11ea-80d3-1c3db0be76bf.png)
+![image](https://user-images.githubusercontent.com/60243183/87701959-bb3ab580-c766-11ea-95fb-977ba989fa05.png)
 
 Added internet permission
 
-![image](https://user-images.githubusercontent.com/60243183/87699811-66e20680-c763-11ea-9941-0a00a5e99106.png)
+![image](https://user-images.githubusercontent.com/60243183/87701827-89c1ea00-c766-11ea-9d9d-6d3ef5b077ba.png)
+
 
 The following code has been added to get the ListView and completed all the TODO's in the source code.
 
