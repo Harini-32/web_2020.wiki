@@ -36,5 +36,7 @@ Parsing the JSON Response to JSON Object.
 
 ![image](https://user-images.githubusercontent.com/60243183/87701060-56cb2680-c765-11ea-9af6-21e7e45299b0.png)
 
-## Conclusion: Learned fetching JSON data from APIs, parsing the JSON data and implemented knowledge by doing ICP.
+## Conclusion: 
+
+Learned fetching JSON data from APIs, parsing the JSON data and implemented knowledge by doing ICP.
  
